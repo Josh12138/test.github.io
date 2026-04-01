@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Josh's Sci-Fi Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- 粒子背景 -->
+  <div id="particles-js"></div>
+
+  <header>
+    <h1>🚀 Josh's Sci-Fi Space</h1>
+    <p>Welcome to my futuristic website</p>
+    <button onclick="toggleDarkMode()">🌙 Toggle Mode</button>
+  </header>
+
+  <main>
+    <section class="card">
+      <img src="https://i.pravatar.cc/100" class="avatar">
+      <h2>About Me</h2>
+      <p>Hello! I'm Josh. I love linguistics, games, and technology.</p>
+    </section>
+
+    <section class="card">
+      <h2>My Interests</h2>
+      <ul>
+        <li>Linguistics</li>
+        <li>Genshin Impact</li>
+        <li>Translation</li>
+        <li>Technology</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Interaction</h2>
+      <button onclick="sayHello()">Say Hello</button>
+      <p id="message"></p>
+    </section>
+  </main>
+
+  <!-- 粒子库 -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+  <!-- 你的JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
